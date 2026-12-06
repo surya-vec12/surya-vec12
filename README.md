@@ -14,5 +14,3 @@ philosophy: learn by doing
 ```
 
 `// more projects coming soon...`
-
-**Contact:** [suryavec12@gmail.com](mailto:suryavec12@gmail.com)
