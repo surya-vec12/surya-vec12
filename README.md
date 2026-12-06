@@ -17,6 +17,4 @@ philosophy: learn by doing
 
 **Contact:** [suryavec12@gmail.com](mailto:suryavec12@gmail.com)
 
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
