@@ -6,10 +6,10 @@ _Somewhere between logic and creativity._
 identity: developer
 mode: building
 interests:
-  - software
-  - backend
-  - web technologies
-  - problem solving
+  > software
+  > backend
+  > web technologies
+  > problem solving
 philosophy: learn by doing
 ```
 
