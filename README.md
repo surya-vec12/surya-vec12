@@ -1,7 +1,6 @@
+# /profile/surya
 
-# /dev/surya
-
-*Somewhere between logic and creativity.*
+_Somewhere between logic and creativity._
 
 ```yaml
 identity: developer
@@ -15,3 +14,5 @@ philosophy: learn by doing
 ```
 
 `// more projects coming soon...`
+
+**Contact:** [suryavec12@gmail.com](mailto:suryavec12@gmail.com)
