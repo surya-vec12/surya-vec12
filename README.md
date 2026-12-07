@@ -1,9 +1,6 @@
 # /profile/surya
 
-<p align="center">
-  <img src="ascii.png" alt="Surya" width="600">
-</p>
-_Somewhere between logic and creativity._
+_Somewhere between logic and creativity_
 
 ```yaml
 identity: developer
