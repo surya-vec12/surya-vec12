@@ -17,7 +17,7 @@ interests:
 philosophy: learn by doing
 ```
 
-## Tech Stack
+## Tech
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
