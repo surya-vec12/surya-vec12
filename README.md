@@ -28,7 +28,7 @@ philosophy: learn by doing
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 
-## GitHub Stats
+## Stats
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=surya-vec12&show_icons=true&theme=dark&hide_border=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=surya-vec12&layout=compact&theme=dark&hide_border=true)
