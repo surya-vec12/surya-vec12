@@ -14,7 +14,7 @@ interests:
   > backend
   > web technologies
   > problem solving
-philosophy: learn by doing
+philosophy: learn by implementing
 ```
 
 ## Tech
