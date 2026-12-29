@@ -30,9 +30,6 @@ philosophy: learn by implementing
 
 ## Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=surya-vec12&show_icons=true&theme=dark&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=surya-vec12&layout=compact&theme=dark&hide_border=true)
-
 ![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=surya-vec12&theme=github_dark)
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=surya-vec12&theme=github_dark)
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=surya-vec12&theme=github_dark)
